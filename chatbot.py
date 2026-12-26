@@ -42,7 +42,7 @@ def generate_response(model, user_input):
 
 def main():
     model = load_model()
-    print("chat with Bilge started, type 'exit' to quit\n")
+    print("chat with Ada started, type 'exit' to quit\n")
 
     while True:
         try:
